@@ -1,0 +1,17 @@
+{
+  "name": "com.maukii.shipkit",
+  "version": "0.1.0",
+  "displayName": "Ship Kit",
+  "description": "One window that builds the game for Windows, Linux, macOS and WebGL, bumps the version and pushes every build to its itch.io channel with butler. Editor only, nothing ends up in builds.",
+  "unity": "2022.3",
+  "author": {
+    "name": "maukii"
+  },
+  "keywords": [
+    "build",
+    "itch",
+    "butler",
+    "release",
+    "webgl"
+  ]
+}
